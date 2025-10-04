@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">TELE-WEATHER</string>
+    <string name="image_description">Imagen del clima</string>
+    <string name="weather_icon">Icono del clima</string>
+</resources>
